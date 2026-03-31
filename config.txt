@@ -1,0 +1,69 @@
+;---------------------------------------------------------------------------
+[Statedef 10000]
+type = S
+anim = 6900
+
+;===========================================================================
+;===========================================================================
+; Groove Points display settings (edit var(0) bitmask as needed)
+[State 10000, see GROOVE POINT]
+type = ParentVarAdd
+trigger1 = !(root,var(0)&2**0)
+var(0) = 0
+;0...GROOVE POINT ON / show Groove Points
+;2**0...GROOVE POINT OFF / hide Groove Points
+
+;===========================================================================
+; Groove gauge DoubleRes settings (edit var(0) bitmask as needed)
+[State 10000, Gauge Setting]
+type = ParentVarAdd
+trigger1 = !(root,var(0)&2**1)
+var(0) = 0
+;0...DoubleRes=4
+;2**1...DoubleRes=0
+
+;===========================================================================
+; Message icon display Y offset (adjust var(57))
+[State 10000, Message Icon Y axis]
+type = ParentVarSet
+trigger1 = 1
+var(57) = -10
+;+...Up
+;-...Down
+;===========================================================================
+;===========================================================================
+
+[State 10000, DestroySelf]
+type = DestroySelf
+trigger1 = time = 1
+
+
+;---------------------------------------------------------------------------
+[Statedef 10010]
+type = S
+anim = 6900
+
+;===========================================================================
+;===========================================================================
+; Groove Points display X offset (adjust var(20))
+[State 10010, GROOVE POINT X axis]
+type = ParentVarSet
+trigger1 = 1
+var(20) = 5
+;+...Forward
+;-...Back
+
+;===========================================================================
+; Groove Points display Y offset (adjust var(21))
+[State 10010, GROOVE POINT Y axis]
+type = ParentVarSet
+trigger1 = 1
+var(21) = -1
+;+...Up
+;-...Down
+;===========================================================================
+;===========================================================================
+
+[State 10010, DestroySelf]
+type = DestroySelf
+trigger1 = time = 1

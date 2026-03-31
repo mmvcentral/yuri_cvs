@@ -1,0 +1,13 @@
+# Move list (numpad notation; P = punch, K = kick)
+
+## Special moves
+Ko-oh Ken (tiger flame): 236 + P
+Kuuga (uppercut dive): 623 + P
+Rai-oh Ken (lightning ball): 236 + K
+Hyakuretsu Binta (slaps): 63214 + K
+Sai-ha (wave): 214 + P
+
+## Super moves
+Haoh Sho Koh Ken: 641236 + P
+Hi-en Rekko: 23623 + P
+Hi-en Hoh-kyaku: 2363214 + K
